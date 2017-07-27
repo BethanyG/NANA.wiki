@@ -4,10 +4,10 @@
     at your command prompt:  `git clone https://github.com/BethanyG/NANA.git`  
   
 2.  Download and install postgres  
-    [*Instructions for Windows*]() ||  [*Instructions for Mac*]() || [*Instructions for Linux*]() || [*Instructions for Windows w/o Admin Privileges*]()  
+    [*Instructions for Windows*](https://www.postgresql.org/download/windows/) ||  [*Instructions for Mac*](https://gist.github.com/sgnl/609557ebacd3378f3b72) || [*Instructions for Linux*](https://wiki.postgresql.org/wiki/Detailed_installation_guides) || [*Instructions for Windows w/o Admin Privileges*](https://dba.stackexchange.com/questions/30722/privileges-required-to-install-postgresql)  
   
 3.  Start the postgres server  
-    [*Windows*]() || [*Mac*]() || [*Linux*]()  
+    [*Windows*](https://stackoverflow.com/questions/36629963/how-to-start-postgresql-on-windows) || [*Mac*](https://stackoverflow.com/questions/7975556/how-to-start-postgresql-server-on-mac-os-x) || [*Linux*](http://suite.opengeo.org/docs/latest/dataadmin/pgGettingStarted/firstconnect.html)  
   
 4.  Create a USDA_Nutrition db & DB user  
     at your command prompt: `createdb -O USDA_Nutrition [_your selected username here_]`  
