@@ -10,21 +10,22 @@
     [*Windows*](https://stackoverflow.com/questions/36629963/how-to-start-postgresql-on-windows) || [*Mac*](https://stackoverflow.com/questions/7975556/how-to-start-postgresql-server-on-mac-os-x) || [*Linux*](http://suite.opengeo.org/docs/latest/dataadmin/pgGettingStarted/firstconnect.html)  
   
 4.  Create a USDA_Nutrition db & DB user  
-    at your command prompt: `createdb -O USDA_Nutrition [_your selected username here_]`  
+    at your command prompt:  
+    `createdb -O USDA_Nutrition <_your selected username here_>`  
   
 5.  Login to psql  
-    at your command prompt:  `psql USDA_Nutrition` 
+    at your command prompt:  
+    `psql USDA_Nutrition`  (prompt should change to _**USDA_Nutrition=#**_)
 
 6.  Run Table Create Script  
-    at `USDA_Nutrition=#` prompt
+    at `USDA_Nutrition=#` prompt:
     
-    **Mac:** \i <_path to your user folder where the repo is_>/NANA/db/USDA_data_files/sr27asc/USDA_create_table_script.sql  
-    **Windows:** \i <_path to your user folder where the repo is_>\NANA\db\USDA_data_files\sr27asc\USDA_create_table_script.sql 
+    **Mac:** \i <_path to where the repo is_>/NANA/db/USDA_data_files/sr27asc/USDA_create_table_script.sql  
+    **Windows:** \i <_path to where the repo is_>\NANA\db\USDA_data_files\sr27asc\USDA_create_table_script.sql 
 
 7.  Verify table create  
-    at `USDA_Nutrition=#` prompt 
-    
-    **\d**  should print:
+    at `USDA_Nutrition=#` prompt:  **\d**  
+    should print:
 
      Schema |               Name               |   Type   |     Owner     
      -------|----------------------------------|----------|-------------
@@ -49,21 +50,21 @@
   
 8.  Prepare Data Import Script  
 
-    Open **NANA/db/USDA_data_files/sr27asc/USDA_data_import_script.sql**  and change all _**db/USDA_data_files/sr27asc/**_ references to reflect the **full path** to where you cloned NANA.  Save file.  
-
-    **e.g.**  _'db/USDA_data_files/sr27asc'_ to  _**'C:\Users\mruser\NANA**\db\USDA_data_files\sr27asc'_
+    * open **NANA/db/USDA_data_files/sr27asc/USDA_data_import_script.sql**  
+    * change all _**db/USDA_data_files/sr27asc/**_ references to reflect the **full path** to where you cloned NANA.  
+       **e.g.**  _'db/USDA_data_files/sr27asc'_ to  _**'C:\Users\mruser\NANA**\db\USDA_data_files\sr27asc'_  
+    * Save file. 
 
 
 9.  Run Data Import Script  
-    at `USDA_Nutrition=#` prompt  
+    at `USDA_Nutrition=#` prompt:  
     
-    **Mac:** \i <_path to your user folder where the repo is_>/NANA/db/USDA_data_files/sr27asc/USDA_data_import_script.sql 
-    **Windows:** \i <_path to your user folder where the repo is_>\NANA\db\USDA_data_files\sr27asc\USDA_data_import_script.sql 
+    **Mac:** \i <_path to where the repo is_>/NANA/db/USDA_data_files/sr27asc/USDA_data_import_script.sql   
+    **Windows:** \i <_path to where the repo is_>\NANA\db\USDA_data_files\sr27asc\USDA_data_import_script.sql 
 
 10.  Verify data import  
-     at `USDA_Nutrition=#` prompt 
-     
-     **select * from food_group_descriptions limit 10;**  should print:
+     at `USDA_Nutrition=#` prompt: **select * from food_group_descriptions limit 10;**  
+     should print:
 
      fdgrp_cd  |         fdgrp_desc          
      ----------|-----------------------------
