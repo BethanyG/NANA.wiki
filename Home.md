@@ -11,7 +11,7 @@
   
 4.  Create a USDA_Nutrition db & DB user  
     at your command prompt:  
-    `createdb -O USDA_Nutrition <_your selected username here_>`  
+    `createdb -O <_your selected username here_> USDA_Nutrition`  
   
 5.  Login to psql  
     at your command prompt:  
