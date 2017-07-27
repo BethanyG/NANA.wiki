@@ -21,7 +21,9 @@
     at `USDA_Nutrition=#` prompt:
     
     **Mac:** \i <_path to where the repo is_>/NANA/db/USDA_data_files/sr27asc/USDA_create_table_script.sql  
-    **Windows:** \i <_path to where the repo is_>\NANA\db\USDA_data_files\sr27asc\USDA_create_table_script.sql 
+    **Windows:** \i '<_path to where the repo is_>/NANA/db/USDA_data_files/sr27asc/USDA_create_table_script.sql'
+    
+    *Note: On Windows, surround your path with single-quotes and use forward-slashes, not back-slashes.*
 
 7.  Verify table create  
     at `USDA_Nutrition=#` prompt:  **\d**  
@@ -52,7 +54,7 @@
 
     * open **NANA/db/USDA_data_files/sr27asc/USDA_data_import_script.sql**  
     * change all _**db/USDA_data_files/sr27asc/**_ references to reflect the **full path** to where you cloned NANA.  
-       **e.g.**  _'db/USDA_data_files/sr27asc'_ to  _**'C:\Users\mruser\NANA**\db\USDA_data_files\sr27asc'_  
+       **e.g.**  _'db/USDA_data_files/sr27asc'_ to  _**'C:/Users/mruser/NANA**/db/USDA_data_files/sr27asc'_  
     * Save file. 
 
 
@@ -60,7 +62,7 @@
     at `USDA_Nutrition=#` prompt:  
     
     **Mac:** \i <_path to where the repo is_>/NANA/db/USDA_data_files/sr27asc/USDA_data_import_script.sql   
-    **Windows:** \i <_path to where the repo is_>\NANA\db\USDA_data_files\sr27asc\USDA_data_import_script.sql 
+    **Windows:** \i '<_path to where the repo is_>/NANA/db/USDA_data_files/sr27asc/USDA_data_import_script.sql'
 
 10.  Verify data import  
      at `USDA_Nutrition=#` prompt: **select * from food_group_descriptions limit 10;**  
