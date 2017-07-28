@@ -1,1 +1,28 @@
-Framework & Library Documentation Links Here
+[**Nutrionix FDA Label in JQuery**](https://github.com/nutritionix/nutrition-label)  
+[**Bootstrap**](http://getbootstrap.com/)  
+[**Flask**](http://flask.pocoo.org/)  
+[**JinJa2 Templates**](http://jinja.pocoo.org/docs/2.9/)  
+[**Beautiful Soup 4**](https://www.crummy.com/software/BeautifulSoup/)  
+[**Pattern**](http://www.clips.ua.ac.be/pattern)  
+[**nltk**](http://www.nltk.org/)  
+[**Stemmers for NLTK**](http://www.nltk.org/howto/stem.html)  
+[**Snowball Language**](https://snowballstem.org/)  
+[**snowballstemmer**](https://github.com/shibukawa/snowball_py)  
+[**psycopg2**](http://initd.org/psycopg/)  
+[**SQLAlchemy**](https://www.sqlalchemy.org/)  
+[**Flask-SQLAlchemy**](http://flask.pocoo.org/extensions/)  
+[**Flask-DebugToolbar**](http://flask.pocoo.org/extensions/)  
+[**html5lib**](https://github.com/html5lib/html5lib-python)  
+[**jsonpickle**](https://jsonpickle.github.io/)  
+[**textblob**](https://textblob.readthedocs.io/en/dev/)  
+[**sqlacodegen**](https://github.com/ksindi/flask-sqlacodegen)  
+
+____________________________________________
+Potential for Future:  
+
+[**ReactJS**](https://facebook.github.io/react/)  
+[**Flask-Bootstrap**](https://pythonhosted.org/Flask-Bootstrap/)  
+[**Requests**](http://docs.python-requests.org/en/master/)  
+[**pint**](https://github.com/hgrecco/pint/blob/master/pint/default_en.txt)  
+[**Pyscaffold**](http://pyscaffold.readthedocs.io/en/v2.5.7/)  
+[**numericalunits**](https://pypi.python.org/pypi/numericalunits)
