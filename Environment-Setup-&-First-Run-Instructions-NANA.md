@@ -8,7 +8,7 @@
 
     *source activate* [environment] || *source activate* [environment] || *workon* [environment]  
 
-4.  Either *conda install* or *pip install*  from the *requirements.txt* file under the main NANA folder:  
+4.  Either *conda install* or *pip install*  from the *requirements.txt* file under the NANA folder:  
     **pip** - at command prompt for env:  **_pip install -r requirements.txt_**  
 
     **conda** - at command prompt for env:  
