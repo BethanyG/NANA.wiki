@@ -10,6 +10,7 @@
 [**snowballstemmer**](https://github.com/shibukawa/snowball_py)  
 [**psycopg2**](http://initd.org/psycopg/)  
 [**SQLAlchemy**](https://www.sqlalchemy.org/)  
+[**postgreSQL**](https://www.postgresql.org/docs/manuals/)  
 [**Flask-SQLAlchemy**](http://flask.pocoo.org/extensions/)  
 [**Flask-DebugToolbar**](http://flask.pocoo.org/extensions/)  
 [**html5lib**](https://github.com/html5lib/html5lib-python)  
