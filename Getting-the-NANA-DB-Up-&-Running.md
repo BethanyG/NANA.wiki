@@ -1,5 +1,3 @@
-## Getting the NANA DB Up & Running
-
 1.  Clone the NANA repo to your userspace  
     at your command prompt:  `git clone https://github.com/BethanyG/NANA.git`  
   
