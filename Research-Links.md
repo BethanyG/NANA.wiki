@@ -1,1 +1,9 @@
-Research Links Here
+[**Chef Watson**](https://blog.kitchenpc.com/2011/07/06/chef-watson/)  
+[**Graphical Recipe Automation**](https://skemman.is/bitstream/1946/22240/1/kristinn_report.pdf)  
+[**AI Suggesting Recipes Based on Food Photos**](http://www.csail.mit.edu/ai_suggests_recipes_based_on_food_photos)  
+[**The Morning Paper:  Word2Vec**](https://blog.acolyer.org/2016/04/21/the-amazing-power-of-word-vectors/)  
+[**The Morning Paper:  GloVe**](https://blog.acolyer.org/2016/04/22/glove-global-vectors-for-word-representation/)  
+[**The Morning Paper: Distributed Representations of Sentences and Documents**](https://blog.acolyer.org/2016/06/01/distributed-representations-of-sentences-and-documents/)  
+[**The Morning Paper: Unsupervised Learning and GANs**](https://blog.acolyer.org/2016/06/01/distributed-representations-of-sentences-and-documents/)  
+[**Using React with Flask/Jinja2**](https://www.quora.com/How-do-you-use-React-js-with-Flasks-Jinja2-template-engine)  
+[****]()
