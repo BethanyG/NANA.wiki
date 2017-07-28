@@ -1,4 +1,3 @@
-## Structure
 ### server.py
     Core of the flask app routing.
 
