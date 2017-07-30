@@ -17,6 +17,6 @@
 [**NYTimes:  Extracting Structured Data From Recipes Using Conditional Random Fields**](https://open.blogs.nytimes.com/2015/04/09/extracting-structured-data-from-recipes-using-conditional-random-fields/)  
 ________________________________________________________
 
-[**Word Vectors and SAT Word Analogies**](https://opendatascience.com/blog/word-vectors-and-sat-analogies/)
-[**Knyfe - Rapid Data Exploration in Python**](https://opendatascience.com/blog/what-is-knife/)
-[**ODSC Tips for Web Scraping in Python**](https://opendatascience.com/blog/general-tips-for-web-scraping-with-python/)
+[**Word Vectors and SAT Word Analogies**](https://opendatascience.com/blog/word-vectors-and-sat-analogies/)  
+[**Knyfe - Rapid Data Exploration in Python**](https://opendatascience.com/blog/what-is-knife/)  
+[**ODSC Tips for Web Scraping in Python**](https://opendatascience.com/blog/general-tips-for-web-scraping-with-python/)  
