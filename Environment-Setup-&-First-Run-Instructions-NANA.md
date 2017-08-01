@@ -21,7 +21,8 @@
 
     at the command prompt inside the virtualenv:  **_python server.py_**
 
-6.  The server should be running on _http://0.0.0.0:5000/_  (**_http://localhost:5000_** for Windows)
+6.  The server should be running on _http://0.0.0.0:5000/_  
+    (**_http://localhost:5000_** for Windows)
  
     Pasting the following URL into the [Analyze] field should produce a cleaned recipe:  
       http://www.manjulaskitchen.com/carrot-ginger-soup/
