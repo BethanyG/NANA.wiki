@@ -8,11 +8,14 @@
 
     *source activate* [environment] || *source activate* [environment] || *workon* [environment]  
 
-4.  Either *conda install* or *pip install*  from the *requirements.txt* file under the NANA folder:  
-    **pip** - at command prompt for env:  **_pip install -r requirements.txt_**  
+4.  Either *pip install*  from the *requirements.txt* file (Mac) or *requirements_win.txt* (Win) under NANA folder:  
+    **pip on Windows** - at command prompt for env:  
+      *  **_pip install wheel_**  
+      *  **_pip install http://www.voidspace.org.uk/python/pycrypto-2.6.1/pycrypto-2.6.1-cp27-none-win_amd64.whl_** 
+      * **_pip install -r requirements_win.txt_**
 
-    **conda** - at command prompt for env:  
-    **_while read requirement; do conda install --yes $requirement; done < requirements.txt_**  
+    **pip on Mac** - at command prompt for env:  
+      *  **_pip install -r requirements.txt_**
 
 5.  Once all dependancies have been installed, start the server from your active environment:  
 
