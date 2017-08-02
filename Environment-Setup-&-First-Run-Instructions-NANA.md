@@ -8,11 +8,12 @@
 
     *source activate* [environment] || *source activate* [environment] || *workon* [environment]  
 
-4.  Either *pip install*  from the *requirements.txt* file (Mac) or *requirements_win.txt* (Win) under NANA folder:  
+4.  *pip install*  from the *requirements.txt* under your NANA repo folder:  
     **pip on Windows** - at command prompt for env:  
       *  **_pip install wheel_**  
-      *  **_pip install http://www.voidspace.org.uk/python/pycrypto-2.6.1/pycrypto-2.6.1-cp27-none-win_amd64.whl_** 
-      * **_pip install -r requirements_win.txt_**
+      *  **_pip install http://www.voidspace.org.uk/python/pycrypto-2.6.1/pycrypto-2.6.1-cp27-none-win_amd64.whl_**  
+         (or the win32 equivalent for non-64 bit Windows)
+      * **_pip install -r requirements.txt_**
 
     **pip on Mac** - at command prompt for env:  
       *  **_pip install -r requirements.txt_**
@@ -25,4 +26,7 @@
     (**_http://localhost:5000_** for Windows)
  
     Pasting the following URL into the [Analyze] field should produce a cleaned recipe:  
-      http://www.manjulaskitchen.com/carrot-ginger-soup/
+      http://www.manjulaskitchen.com/carrot-ginger-soup/  
+      
+      **NOTE:**  _Due to the Pattern lib being incompatible with python 3.6,  
+                 the above will throw an error if you are installing from the 3.6_rewrite branch._
